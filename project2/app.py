@@ -84,7 +84,7 @@ def generate_scenes_locally(idea, genre, tone, audience, n_scenes) -> List[Scene
     return scenes
 
 # --------------------------- Hugging Face API -------------------------- #
-HF_TOKEN = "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"
+HF_TOKEN = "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"
 API_URL = "https://api-inference.huggingface.co/models/stabilityai/stable-diffusion-xl-base-1.0"
 headers = {"Authorization": f"Bearer {HF_TOKEN}"}
 
@@ -174,7 +174,7 @@ st.title("📖 Text-to-Image Story Generator")
 with st.sidebar:
     st.header("Settings")
     idea = st.text_area(
-        "Story idea", 
+        "Give Your Story idea", 
         placeholder="A young girl finds a secret door in her grandmother's attic.",
         height=120,
     )
